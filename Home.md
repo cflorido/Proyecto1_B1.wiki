@@ -12,8 +12,7 @@ Aquí puedes encontrar los documentos clave del proyecto, incluyendo las diaposi
 
 ## 🎥 **Video Explicativo**  
 📺 Mira la explicación del proyecto en YouTube:  
-🔗 [Ver Video](https://youtu.be/ffdV4boa380?si=2Op6PmrIZV0qa11x)  
-
+🔗 [Ver Video](https://www.youtube.com/watch?v=otUQbvEA8Ug)
 
 ## 📊 **Resultados del CSV con Pruebas**  
 📋 Aquí puedes encontrar el archivo con las predicciones realizadas por el modelo:  
