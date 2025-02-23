@@ -10,6 +10,7 @@ Aquí puedes encontrar los documentos clave del proyecto, incluyendo las diaposi
 📖 Consulta el informe detallado con los resultados del análisis:  
 🔗 [Enlace al informe final](https://github.com/user-attachments/files/18926929/BI.-.Proyecto.1.Etapa.1.pdf)
 
-## 📹 Video Explicativo**  
-🔗 [Enlace al video](https://youtu.be/ffdV4boa380?si=2Op6PmrIZV0qa11x)  
+## 🎥 **Video Explicativo**  
+📺 Mira la explicación del proyecto en YouTube:  
+🔗 [Ver Video](https://youtu.be/ffdV4boa380?si=2Op6PmrIZV0qa11x)  
 
