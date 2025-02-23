@@ -14,3 +14,8 @@ Aquí puedes encontrar los documentos clave del proyecto, incluyendo las diaposi
 📺 Mira la explicación del proyecto en YouTube:  
 🔗 [Ver Video](https://youtu.be/ffdV4boa380?si=2Op6PmrIZV0qa11x)  
 
+
+## 📊 **Resultados del CSV con Pruebas**  
+📋 Aquí puedes encontrar el archivo con las predicciones realizadas por el modelo:  
+🔗 [Descargar resultados](https://github.com/user-attachments/files/18926952/particion_prueba_estudiantes.csv)
+
