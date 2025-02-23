@@ -3,7 +3,7 @@
 Aquí puedes encontrar los documentos clave del proyecto, incluyendo las diapositivas de la presentación y el informe final.  
 
 ## 📂 **Diapositivas de la Presentación**  
-🖥️ Descarga las diapositivas en formato PDF o PowerPoint:  
+🖥️ Descarga las diapositivas en formato PDF:  
 🔗 [Enlace a las diapositivas](https://github.com/user-attachments/files/18926926/Diapositivas.pdf)
 
 ## 📄 **Informe Final**  
