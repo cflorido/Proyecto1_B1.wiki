@@ -11,5 +11,5 @@ Aquí puedes encontrar los documentos clave del proyecto, incluyendo las diaposi
 🔗 [Enlace al informe final](https://github.com/user-attachments/files/18926929/BI.-.Proyecto.1.Etapa.1.pdf)
 
 ## 📹 Video Explicativo**  
-🎥 **Mira el video aquí:** [Enlace al video](https://youtu.be/ffdV4boa380?si=2Op6PmrIZV0qa11x)  
+🔗 [Enlace al video](https://youtu.be/ffdV4boa380?si=2Op6PmrIZV0qa11x)  
 
